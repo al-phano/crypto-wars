@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="cyber" x1="0" x2="1">
+      <stop offset="0" stop-color="#00F0FF"/>
+      <stop offset="1" stop-color="#9B5CFF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="transparent"/>
+
+  <!-- diagonal cyber scan -->
+  <g opacity="0.22" stroke="url(#cyber)" stroke-width="2">
+    <path d="M-30 30 L542 312" />
+    <path d="M-30 100 L542 382" />
+    <path d="M-30 170 L542 452" />
+    <path d="M-30 240 L542 522" />
+  </g>
+
+  <!-- faint grid -->
+  <g opacity="0.12" stroke="#3B7CFF" stroke-width="1">
+    <path d="M0 64 L512 64"/>
+    <path d="M0 128 L512 128"/>
+    <path d="M0 192 L512 192"/>
+    <path d="M0 256 L512 256"/>
+    <path d="M0 320 L512 320"/>
+    <path d="M0 384 L512 384"/>
+    <path d="M0 448 L512 448"/>
+  </g>
+
+  <!-- subtle circuit dots -->
+  <g opacity="0.25" fill="#00F0FF">
+    <circle cx="80" cy="86" r="2"/>
+    <circle cx="190" cy="210" r="2"/>
+    <circle cx="300" cy="140" r="2"/>
+    <circle cx="420" cy="300" r="2"/>
+    <circle cx="120" cy="360" r="2"/>
+    <circle cx="360" cy="430" r="2"/>
+  </g>
+
+  <rect width="512" height="512" fill="url(#fade)" opacity="0.65"/>
+</svg>

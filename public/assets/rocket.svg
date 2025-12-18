@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="metalGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#F8FBFF"/>
+      <stop offset="0.5" stop-color="#D6E2FF"/>
+      <stop offset="1" stop-color="#A9B9E8"/>
+    </linearGradient>
+    <linearGradient id="neonCyan" x1="0" x2="1">
+      <stop offset="0" stop-color="#00F0FF"/>
+      <stop offset="1" stop-color="#48FFB5"/>
+    </linearGradient>
+    <linearGradient id="neonMagenta" x1="0" x2="1">
+      <stop offset="0" stop-color="#9B5CFF"/>
+      <stop offset="1" stop-color="#FF4DD8"/>
+    </linearGradient>
+    <linearGradient id="noseGrad" x1="0" x2="1" y1="0.2" y2="1">
+      <stop offset="0" stop-color="#FF4DD8"/>
+      <stop offset="1" stop-color="#FF7A00"/>
+    </linearGradient>
+
+    <filter id="outerGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- outer neon glow silhouette -->
+  <g filter="url(#outerGlow)" opacity="0.75">
+    <!-- main body -->
+    <path d="M256 24
+             C302 78 316 142 316 206
+             L316 336
+             C316 412 292 468 256 504
+             C220 468 196 412 196 336
+             L196 206
+             C196 142 210 78 256 24 Z"
+          fill="url(#neonCyan)"/>
+    <!-- fins glow -->
+    <path d="M196 308 L128 352 L154 420 L196 392 Z" fill="url(#neonMagenta)"/>
+    <path d="M316 308 L384 352 L358 420 L316 392 Z" fill="url(#neonMagenta)"/>
+  </g>
+
+  <!-- main body -->
+  <path d="M256 32
+           C298 84 308 146 308 206
+           L308 336
+           C308 404 286 454 256 482
+           C226 454 204 404 204 336
+           L204 206
+           C204 146 214 84 256 32 Z"
+        fill="url(#metalGrad)"/>
+
+  <!-- nose cone -->
+  <path d="M256 12 L304 96 L256 138 L208 96 Z" fill="url(#noseGrad)"/>
+
+  <!-- canopy -->
+  <ellipse cx="256" cy="160" rx="20" ry="26" fill="#00F0FF" opacity="0.95" stroke="#FFFFFF" stroke-width="3"/>
+  <ellipse cx="256" cy="160" rx="12" ry="16" fill="#0B1020" opacity="0.75"/>
+
+  <!-- side fins -->
+  <path d="M204 306 L126 348 L156 428 L204 392 Z" fill="#DCE7FF"/>
+  <path d="M308 306 L386 348 L356 428 L308 392 Z" fill="#DCE7FF"/>
+
+  <!-- engine bell -->
+  <path d="M226 446 L286 446 L300 486 L212 486 Z" fill="#1A2346"/>
+  <path d="M236 452 L276 452 L284 474 L228 474 Z" fill="url(#neonMagenta)" opacity="0.8"/>
+
+  <!-- cyber panels -->
+  <rect x="234" y="210" width="44" height="96" rx="14" fill="#0B1020" opacity="0.35"/>
+  <rect x="240" y="220" width="32" height="18" rx="6" fill="url(#neonCyan)" opacity="0.9"/>
+  <rect x="240" y="246" width="32" height="12" rx="6" fill="url(#neonMagenta)" opacity="0.85"/>
+  <rect x="240" y="268" width="32" height="18" rx="6" fill="url(#neonCyan)" opacity="0.9"/>
+</svg>
